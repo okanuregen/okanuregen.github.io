@@ -21,7 +21,8 @@ header.top a{color:#fff;text-decoration:none;font-weight:700;font-size:22px;text
 .hero p{font-size:20px;font-weight:600;margin:0 0 22px;color:#fff;max-width:560px}
 .hero .icon{display:none}
 .stores{display:flex;flex-wrap:wrap;gap:10px}
-.stores span{background:#ffffffd9;border:2px solid #fff;color:var(--ink);border-radius:16px;padding:9px 16px;font-weight:700;font-size:15px;box-shadow:0 4px 0 #a99ac5}
+.stores span,.stores a{background:#ffffffd9;border:2px solid #fff;color:var(--ink);border-radius:16px;padding:9px 16px;font-weight:700;font-size:15px;box-shadow:0 4px 0 #a99ac5;text-decoration:none}
+.stores a:hover{background:#fff}
 .stores small{display:block;font-weight:500;color:var(--soft);font-size:12px}
 .lights{display:flex;gap:8px;margin:0 0 18px}
 .lights i{width:18px;height:18px;border-radius:7px;box-shadow:0 3px 0 #0000001f}
