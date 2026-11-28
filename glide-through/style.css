@@ -22,6 +22,7 @@ header.top a { color: var(--ink); text-decoration: none; font-weight: 800; font-
 .stores span, .stores a { background: var(--card); border: 1px solid var(--line); color: var(--ink); border-radius: 14px; padding: 10px 16px; font-weight: 800; font-size: 15px; text-decoration: none; }
 .stores a:hover { border-color: var(--amberLight); }
 .stores small { display: block; font-weight: 700; color: var(--soft); font-size: 12px; }
+.doc .stores { margin: 4px 0 16px; }
 .shots { display: flex; gap: 14px; overflow-x: auto; padding: 18px 2px 22px; scroll-snap-type: x mandatory; }
 .shots img { height: 420px; border-radius: 18px; scroll-snap-align: start; box-shadow: 0 10px 30px rgba(0,0,0,.35); flex: none; }
 .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; padding: 8px 0 28px; }

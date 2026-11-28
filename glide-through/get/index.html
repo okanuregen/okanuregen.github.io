@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Glide Through</title>
+<meta name="description" content="Download Glide Through for Android or iPhone.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111838">
+<link rel="icon" href="/glide-through/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/glide-through/img/icon.png">
+<link rel="stylesheet" href="/glide-through/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="/glide-through/"><img src="/glide-through/img/icon.png" alt=""></a><a href="/glide-through/">Glide Through</a></header>
+
+<section class="doc">
+<h1>Get Glide Through</h1>
+<p id="msg" hidden>Opening the store…</p>
+<p>A calm sliding-block puzzle: 300 levels that keep getting harder. Free.</p>
+<div class="stores"><a id="play" href="https://play.google.com/store/apps/details?id=com.okanuregen.glidethrough&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dget">Google Play<small>Android</small></a><a href="https://apps.apple.com/app/id6824566628">App Store<small>iPhone and iPad</small></a></div>
+<p class="date">Android opens Google Play, iPhone and iPad open the App Store.</p>
+</section>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), tags = [];
+  ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k, i) {
+    var v = (q.get(k) || ['website', 'get', ''][i]).replace(/[^A-Za-z0-9_.-]/g, '').slice(0, 60);
+    if (v) tags.push(k + '=' + v);
+  });
+  var play = "https://play.google.com/store/apps/details?id=com.okanuregen.glidethrough" + '&referrer=' + encodeURIComponent(tags.join('&'));
+  document.getElementById('play').href = play;
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var to = /Android/i.test(ua) ? play : ios ? "https://apps.apple.com/app/id6824566628" : '';
+  if (to) { document.getElementById('msg').hidden = false; location.replace(to); }
+})();</script>
+
+<footer>
+<nav><a href="/glide-through/">Glide Through</a><a href="/glide-through/privacy/">Privacy policy</a><a href="/glide-through/support.html">Support</a><a href="/glide-through/delete-data/">Delete your data</a><a href="/tailjam/">Tail Jam, our other game</a></nav>
+<div>© 2026 Nakoneg Studio (Okan Üregen). This website sets no cookies and collects no data. It is hosted on GitHub Pages, which may log visitors' IP addresses for security (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). Font: Nunito, <a href="/glide-through/fonts/OFL.txt">SIL Open Font License</a>.</div>
+</footer>
+</div>
+</body>
+</html>
